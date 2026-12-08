@@ -1,9 +1,11 @@
+import type { ReactNode } from "react";
+import { CountUp } from "./CountUp";
 import { Icon } from "./Icon";
 
-const STATS = [
-  { value: "8,593", label: "Products in ready stock" },
-  { value: "151", label: "Categories across six families" },
-  { value: "24 h", label: "Dispatch on ready stock" },
+const STATS: { value: ReactNode; label: string }[] = [
+  { value: <CountUp to={8593} />, label: "Products in ready stock" },
+  { value: <CountUp to={151} />, label: "Categories across six families" },
+  { value: <CountUp to={24} suffix=" h" />, label: "Dispatch on ready stock" },
   { value: "GST", label: "Invoice on every order" },
 ];
 
